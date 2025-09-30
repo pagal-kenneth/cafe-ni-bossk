@@ -1,0 +1,113 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&family=Playfair+Display:wght@600&display=swap');
+
+
+body {
+    font-family: 'Quicksand', sans-serif; 
+    background: #f5efe6; 
+    margin: 0;
+    padding: 0;
+    color: #3e2723;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+
+.main {
+    background: #ffffff; 
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1); 
+    max-width: 900px;
+    width: 90%;
+    text-align: center;
+}
+
+
+.title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.8rem;
+    margin-bottom: 30px;
+    color: #4e342e;
+    border-bottom: 2px solid #d7ccc8; 
+    padding-bottom: 10px;
+}
+
+
+.section {
+    font-size: 1.8rem;
+    margin: 40px 0 20px;
+    color: #6d4c41;
+    border-bottom: 2px solid #a1887f;
+    padding-bottom: 6px;
+    display: inline-block;
+}
+
+
+.menu-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 20px;
+    list-style: none; 
+    padding: 0;
+}
+
+
+.menu-card {
+    background: #faf7f4;
+    border-radius: 12px;
+    padding: 20px;
+    width: 250px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s ease, background 0.3s ease, color 0.3s ease;
+    text-align: center;
+    cursor: pointer;
+}
+
+
+.menu-card:hover {
+    transform: translateY(-5px);
+    background: #fcefe3; /* light beige hover */
+    color: #4e342e;
+}
+
+
+.menu-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem;
+    margin: 0 0 10px;
+    color: #3e2723;
+}
+
+
+.price {
+    display: block;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #a0522d;
+    margin-bottom: 12px;
+}
+
+
+.description {
+    font-size: 1rem;
+    line-height: 1.5;
+    color: #5d4037;
+}
+
+
+@media (max-width: 600px) {
+    .menu-card {
+        width: 100%;
+    }
+    .title {
+        font-size: 2rem;
+    }
+    .section {
+        font-size: 1.5rem;
+    }
+}
